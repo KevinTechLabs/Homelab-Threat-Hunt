@@ -16,3 +16,4 @@ __pycache__/
 
 # Real addressing plan and names used by the sanitizer
 scripts/site.local.json
+*.db
